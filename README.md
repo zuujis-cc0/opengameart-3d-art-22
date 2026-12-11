@@ -27,12 +27,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 | <a href="generic-anime-face"><img src="previews/generic-anime-face.png" width="160" alt="Generic Anime Face"></a><br><b><a href="generic-anime-face">Generic Anime Face</a></b><br><sub>by Barely_Banquo · <a href="https://opengameart.org/content/generic-anime-face">source</a></sub> | <a href="generic-rabbit-obj"><img src="previews/generic-rabbit-obj.png" width="160" alt="Generic Rabbit .obj"></a><br><b><a href="generic-rabbit-obj">Generic Rabbit .obj</a></b><br><sub>by Djsedj · <a href="https://opengameart.org/content/generic-rabbit-obj">source</a></sub> | <a href="glass-and-wrought-iron-desk-lamp"><img src="previews/glass-and-wrought-iron-desk-lamp.png" width="160" alt="Glass and Wrought Iron Desk Lamp"></a><br><b><a href="glass-and-wrought-iron-desk-lamp">Glass and Wrought Iron Desk Lamp</a></b><br><sub>by philbgarner · <a href="https://opengameart.org/content/glass-and-wrought-iron-desk-lamp">source</a></sub> | <a href="globe-0"><img src="previews/globe-0.png" width="160" alt="Globe"></a><br><b><a href="globe-0">Globe</a></b><br><sub>by Cough-E · <a href="https://opengameart.org/content/globe-0">source</a></sub> |
 | <a href="glutton-demon"><img src="previews/glutton-demon.jpg" width="160" alt="Glutton Demon"></a><br><b><a href="glutton-demon">Glutton Demon</a></b><br><sub>by Teh_Bucket · <a href="https://opengameart.org/content/glutton-demon">source</a></sub> | <a href="golem4"><img src="previews/golem4.png" width="160" alt="Golem4"></a><br><b><a href="golem4">Golem4</a></b><br><sub>by Karmabub · <a href="https://opengameart.org/content/golem4">source</a></sub> |  |  |
 
-### Not copied here
-
-These files are over GitHub's 100 MB limit; get them from OpenGameArt:
-
-- `custom-harley-davidson-flh-1972/FLH1200/OPEN_GAME/MODELS/HighPoly_LowPoly_Bakes.blend` (198.1 MB), from [Custom Harley Davidson FLH 1972](https://opengameart.org/content/custom-harley-davidson-flh-1972)
-
 ---
 
 Kept up to date by this repository's own [update workflow](.github/workflows/update.yml), with code and plan from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror). Something wrong? [Open an issue there](https://github.com/zuujis-cc0/cc0-mirror/issues/new) or use the [private report form](https://games.zuujis.com/report).
